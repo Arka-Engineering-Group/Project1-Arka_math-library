@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arka-math"
+version = "0.1.2"
+description = "A modular, pure-Python mathematics library by Arka Engineering Group"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Arka Engineering Group", email = "arka.eng.group08@gmail.com"}
+]
+keywords = ["math", "calculus", "linear-algebra", "numerical-methods", "trigonometry"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = []
+
+[project.scripts]
+arka-math = "arka_math.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Arka-Engineering-Group/Project1-Arka_math-library"
+Repository = "https://github.com/Arka-Engineering-Group/Project1-Arka_math-library"
+
+[tool.setuptools.packages.find]
+where = ["src"]

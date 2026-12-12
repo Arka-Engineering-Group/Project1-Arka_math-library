@@ -1,91 +1,229 @@
-!["Project 1"](image/Project_1.jpg)
-# 🧮 کتابخانه ریاضی Arka_math
+![Arka Math Library](image/Project_1.jpg)
 
-این پروژه یک کتابخانه جامع ریاضی در پایتون است که با رویکرد **تابع‌نویسی (Functional Programming)** توسعه داده می‌شود. وظایف توسعه این پروژه در ۵ گروه تخصصی ۴ نفره تقسیم‌بندی شده است تا تمامی ماژول‌های محاسباتی به صورت مستقل پیاده‌سازی و در نهایت یکپارچه شوند.
+# 🧮 Arka_math — Modular Pure-Python Mathematics Library
 
----
+[![PyPI version](https://img.shields.io/pypi/v/arka-math.svg?color=blue)](https://pypi.org/project/arka-math/)
+[![Python Versions](https://img.shields.io/pypi/pyversions/arka-math.svg)](https://pypi.org/project/arka-math/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Dependencies](https://img.shields.io/badge/dependencies-none%20(Pure%20Python)-brightgreen.svg)](https://pypi.org/project/arka-math/)
 
-## 📐 گروه اول: مثلثات (Trigonometry)
-> **تمرکز این گروه:** محاسبه مقادیر مثلثاتی با استفاده از تقریب‌های عددی و سری‌ها (بدون استفاده از کتابخانه `math` پایتون).
-
-* **👤 عضو ۱ (توابع پایه و تبدیل واحد):**
-  * نوشتن توابع تبدیل زاویه (`degree_to_radian` و `radian_to_degree`).
-  * پیاده‌سازی توابع اصلی `sin(x)` و `cos(x)` با استفاده از بسط تیلور (دریافت تعداد جملات سری تیلور به عنوان آرگومان اختیاری برای تنظیم دقت تقریب).
-* **👤 عضو ۲ (توابع ثانویه و مدیریت استثناها):**
-  * پیاده‌سازی توابع `tan(x)`، `cot(x)` `sec(x)` و `csc(x)` با استفاده از خروجی‌های توابع عضو اول.
-  * مدیریت خطای مجانب‌ها (مانند هندل کردن خطای تقسیم بر صفر در تانژانت زاویه ۹۰ درجه).
-* **👤 عضو ۳ (توابع معکوس مثلثاتی):**
-  * پیاده‌سازی توابع  `arcsin(x)` `arccos(x)` و `arctan(x)`.
-  * استفاده از بسط مک‌لورن مخصوص توابع معکوس و تعریف دقیق دامنه ورودی (بین $1-$ تا $1$ برای سینوس و کسینوس معکوس).
-* **👤 عضو ۴ (توابع هیپربولیک/هذلولوی):**
-  * نوشتن تابع پایه برای محاسبه $e^x$ (تابع نمایی با سری تیلور).
-  * پیاده‌سازی توابع کاربردی در مهندسی شامل `sinh(x)`، `cosh(x)` و `tanh(x)` با استفاده از فرمول‌های نمایی.
+**`arka-math`** is a modular, lightweight mathematics, linear algebra, and numerical analysis library for Python. Built with a **Functional Programming** approach and **zero external dependencies (Pure Python)**, it was developed by the **Arka Engineering Group** across five specialized engineering teams.
 
 ---
 
-## 🧮 گروه دوم: ماتریس‌ها (Matrices)
-> **تمرکز این گروه:** کار با ماتریس‌ها به عنوان لیست‌های تودرتو (List of Lists) و انجام عملیات جبر خطی.
+## ✨ Key Features
 
-* **👤 عضو ۱ (ساختار و اعتبارسنجی):**
-  * بررسی اعتبار ماتریس (مساوی بودن طول همه سطرها).
-  * استخراج ابعاد ماتریس (تعداد سطر و ستون).
-  * توسعه تابعی برای چاپ قالب‌بندی‌شده و زیبای ماتریس در کنسول جهت دیباگ کردن کدها توسط سایر اعضا.
-* **👤 عضو ۲ (عملیات پایه):**
-  * پیاده‌سازی توابع جمع، تفریق و ضرب یک عدد اسکالر در ماتریس.
-  * بررسی شروط پایه‌ای (مانند برابری ابعاد) قبل از انجام هرگونه عملیات.
-* **👤 عضو ۳ (ضرب و ترانهاده):**
-  * پیاده‌سازی الگوریتم ضرب ماتریسی (سطر در ستون) همراه با شرط برابری ستون‌های ماتریس اول و سطرهای ماتریس دوم.
-  * نوشتن تابع ترانهاده (Transpose) برای جابه‌جایی درایه‌های $a_{ij}$ با $a_{ji}$.
-* **👤 عضو ۴ (دترمینان و الگوریتم‌های بازگشتی):**
-  * پیاده‌سازی تابع بازگشتی (Recursive) برای محاسبه دترمینان ماتریس‌های $N \times N$.
-  * نوشتن توابع کمکی برای یافتن کهاد (Minor) ماتریس.
+* **Zero External Dependencies:** Every numerical algorithm, series expansion, and matrix operation is implemented from scratch in pure Python.
+* **Modular `src-layout` Architecture:** Cleanly organized into five specialized subpackages (`trigonometry`, `matrices`, `equations`, `derivatives`, and `integrals`).
+* **Numerical Stability & Input Validation:** Includes angle reduction to $[-\pi, \pi]$, overflow protection, strict domain checks, and standard Python exceptions (`ValueError`, `TypeError`, `ZeroDivisionError`).
+* **Built-in CLI & Inspection:** Verify installation and view package documentation directly from the terminal using `arka-math` or inside Python via `arka_math.info()`.
 
 ---
 
-## 🔍 گروه سوم: حل معادلات (Equation Solving)
-> **تمرکز این گروه:** یافتن ریشه‌های معادلات و بازگرداندن خروجی‌ها به شکل تاپل (Tuple) یا لیست.
+## 👥 Contributors & License
 
-* **👤 عضو ۱ (معادلات پایه و تحلیلی):**
-  * پیاده‌سازی توابع حل دقیق معادلات درجه اول و درجه دوم.
-  * مدیریت اعدادی با ریشه‌های منفی و تولید خروجی از نوع اعداد مختلط (`complex`) در پایتون.
-* **👤 عضو ۲ (حل عددی روش نیوتن-رافسون):**
-  * پیاده‌سازی الگوریتم نیوتن-رافسون برای یافتن ریشه معادلات دلخواه.
-  * دریافت سه آرگومان ورودی: تابع ریاضی، تابع مشتق آن (مستخرج از ماژول گروه ۴) و نقطه حدس اولیه.
-* **👤 عضو ۳ (حل عددی روش Bisection):**
-  * پیاده‌سازی الگوریتم نصف کردن (تنصیف).
-  * دریافت بازه $[a, b]$، بررسی شرط تغییر علامت و کوچک کردن بازه تا رسیدن به دقت مطلوب (تلورانس خطا).
-* **👤 عضو ۴ (حل دستگاه معادلات خطی):**
-  * پیاده‌سازی روش کرامر (Cramer's Rule) برای حل دستگاه معادلات.
-  * دریافت دستگاه به شکل دو ماتریس ضرایب و مقادیر، و فراخوانی تابع دترمینان (از ماژول گروه ۲) برای محاسبه ریشه‌ها.
+Developed by **Arka Engineering Group** ([GitHub Organization](https://github.com/Arka-Engineering-Group)):
+
+* **Project Architecture, Integration & Packaging:** Erfan Rashidi
+* **Trigonometry Team:** Amirreza Sistani, Hadi Firouzjaei, Erfan Rashidi, Mohsen Kakooei
+* **Matrices Team:** Artin Azari, Hadi Firouzjaei, Erfan Rashidi, Farzaneh Aghighi
+* **Equations Team:** Sorena Emadi, Saba Darvish, Hadi Firouzjaei, Erfan Rashidi
+* **Derivatives Team:** Dina Kianfar, Erfan Rashidi, Amirreza Khatir, Saleh Shakibi
+* **Integrals Team:** Mohammad Irani, Sorena Emadi, Amir Soleymani, Hadi Firouzjaei
+
+## 📦 Installation
+
+### Install from PyPI
+```bash
+pip install arka-math
+```
+
+### Install from Source (Development)
+```bash
+git clone [https://github.com/Arka-Engineering-Group/Project1-Arka_math-library.git](https://github.com/Arka-Engineering-Group/Project1-Arka_math-library.git)
+cd Project1-Arka_math-library
+pip install -e .
+```
+
+### Verify Installation
+Run the built-in CLI command in your terminal to confirm the package is active and inspect available modules:
+```bash
+arka-math
+```
+Or inside a Python session:
+```python
+import arka_math
+arka_math.info()
+```
 
 ---
 
-## 📉 گروه چهارم: مشتق (Derivative)
-> **تمرکز این گروه:** انجام محاسبات عددی با گام‌های بسیار کوچک (مانند $h = 10^{-5}$) برای تحلیل تغییرات توابع.
+## 🚀 Quick Start
 
-* **👤 عضو ۱ (مشتق‌گیری مرتبه اول):**
-  * محاسبه مشتق با تقریب‌های «تفاضل پیش‌رو»، «تفاضل پس‌رو» و «تفاضل مرکزی».
-  * محاسبه و بازگرداندن شیب خط مماس در یک نقطه مشخص $x$.
-* **👤 عضو ۲ (مشتقات مراتب بالاتر):**
-  * پیاده‌سازی تابعی برای محاسبه مشتق مرتبه دوم و سوم با تعمیم فرمول‌های تفاضلی جهت تحلیل تقعر نمودارها.
-* **👤 عضو ۳ (مشتقات جزئی و گرادیان):**
-  * دریافت یک تابع چندمتغیره به همراه برداری از نقاط.
-  * محاسبه مشتق جزئی (Partial Derivative) نسبت به یک متغیر خاص (با ثابت نگه داشتن سایر متغیرها).
-* **👤 عضو ۴ (کاربرد مشتق):**
-  * یافتن نقاط اکسترمم نسبی (ماکزیمم و مینیمم لوکال) در یک بازه مشخص با دریافت یک رابطه ریاضی.
-  * تولید و چاپ معادله خط مماس بر نمودار به صورت یک رشته متنی (String).
+```python
+from arka_math import trigonometry, matrices, equations, derivatives, integrals
+
+# 1. Trigonometry & Hyperbolic Functions
+rad = trigonometry.degree_to_radian(30)
+print("sin(30 deg) =", trigonometry.sin(rad))        # 0.5
+print("arcsin(0.5) =", trigonometry.arcsin(0.5))    # ~0.5236
+print("sinh(1) =", trigonometry.sinh(1))            # ~1.1752
+
+# 2. Matrices & Linear Algebra
+A = [[1, 2], [3, 4]]
+B = [[5, 6], [7, 8]]
+print("A + B =", matrices.add_matrices(A, B))
+print("A @ B =", matrices.multiply_matrices(A, B))
+print("A^T =", matrices.transpose(A))
+print("det(A) =", matrices.determinant(A))          # -2
+
+# 3. Equation Solving & Linear Systems
+print("2x - 4 = 0 -> x =", equations.solve_linear(2, -4))
+print("x^2 + 1 = 0 ->", equations.solve_quadratic(1, 0, 1))  # (1j, -1j)
+print("Bisection:", equations.bisection(lambda x: x**3 - x - 2, 1, 2))
+print("Newton-Raphson:", equations.newton_raphson(lambda x: x**2 - 2, x0=1.0))
+print("Cramer's Rule:", equations.cramer_solve([[2, 1], [1, -1]], [5, 1]))
+
+# 4. Numerical Differentiation, Gradients & Extrema
+f = lambda x: x**3 - 3*x
+print("f'(2) =", derivatives.derivative_central(f, 2))
+print("f''(2) =", derivatives.second_derivative(f, 2))
+print("Local Extrema:", derivatives.find_local_extrema(f, -3, 3))
+print("Tangent Line:", derivatives.tangent_line_equation(f, 2))
+
+g = lambda x, y: x**2 * y + y**3
+print("Gradient at (2, 3):", derivatives.gradient(g, [2.0, 3.0]))
+
+# 5. Numerical Integration (Single & Double)
+print("Midpoint Riemann:", integrals.mid_riemann(lambda x: x**2, 0, 1, n=1000))
+print("Trapezoidal:", integrals.trapezoid(lambda x: x**2, 0, 1, n=1000))
+print("Simpson's 1/3:", integrals.simpson(lambda x: x**2, 0, 1, n=100))
+print("Double Integral:", integrals.double_integral(lambda x, y: x * y, 0, 2, 0, 3))
+```
 
 ---
 
-## 📈 گروه پنجم: انتگرال (Integral)
-> **تمرکز این گروه:** محاسبه مساحت زیر نمودار در بازه مشخص $[a, b]$ بر اساس تعداد گام‌های تقسیم‌بندی ($n$).
+## 🧩 Modules & Team Contributions
 
-* **👤 عضو ۱ (مجموع ریمان):**
-  * پیاده‌سازی الگوریتم‌های پایه مستطیلی چپ، راست و نقطه میانی جهت ایجاد درک پایه‌ای از انتگرال‌گیری عددی.
-* **👤 عضو ۲ (روش ذوزنقه‌ای):**
-  * پیاده‌سازی انتگرال‌گیری با تقریب ذوزنقه‌ای برای دستیابی به دقت محاسباتی بالاتر نسبت به روش مستطیلی.
-* **👤 عضو ۳ (روش سیمپسون):**
-  * پیاده‌سازی قانون سیمپسون با استفاده از برازش سهمی‌ها روی نقاط، برای رسیدن به بالاترین دقت در میان روش‌های کلاسیک.
-* **👤 عضو ۴ (انتگرال دوگانه):**
-  * پیاده‌سازی تابع محاسبه انتگرال روی فضاهای دو بعدی.
-  * دریافت رابطه دو متغیره $f(x,y)$ و دو بازه مجزا (برای $x$ و $y$) و محاسبه حجم زیر رویه با استفاده از حلقه‌های تودرتو.
+### 1️⃣ Group 1: Trigonometry (`arka_math.trigonometry`)
+Numerical computation of circular, inverse, and hyperbolic functions using Taylor and Maclaurin series expansions with automatic angle reduction.
+
+| Module | Functions & Constants | Description | Contributor |
+| :--- | :--- | :--- | :--- |
+| `basic_trig.py` | `PI`, `degree_to_radian`, `radian_to_degree`, `sin`, `cos` | Angle unit conversions and Taylor-series sine & cosine | **Amirreza Sistani** |
+| `secondary_trig.py` | `tan`, `cot`, `sec`, `csc` | Secondary trigonometric functions with asymptote zero-division handling | **Hadi Firouzjaei** |
+| `inverse_trig.py` | `arcsin`, `arccos`, `arctan` | Inverse trigonometric functions with domain validation and fast series convergence | **Erfan Rashidi** |
+| `hyperbolic.py` | `exp`, `sinh`, `cosh`, `tanh`, `coth`, `sech`, `csch` | Exponential ($e^x$) and hyperbolic functions with overflow protection | **Mohsen Kakooei** |
+
+---
+
+### 2️⃣ Group 2: Matrices (`arka_math.matrices`)
+Linear algebra operations on 2D nested lists (`list[list[float]]`) without mutating input matrices in place.
+
+| Module | Functions | Description | Contributor |
+| :--- | :--- | :--- | :--- |
+| `matrix_validation.py` | `is_valid_matrix`, `validate_matrix`, `get_dimensions`, `print_matrix` | Structural validation, dimension extraction, and formatted console printing | **Artin Azari** |
+| `basic_operations.py` | `add_matrices`, `subtract_matrices`, `scalar_multiply`, `scalar_add` | Element-wise matrix addition/subtraction and scalar operations | **Hadi Firouzjaei** |
+| `multiply_transpose.py` | `transpose`, `multiply_matrices` | Matrix transposition and row-by-column matrix multiplication ($A \times B$) | **Erfan Rashidi** |
+| `determinant.py` | `get_minor`, `determinant` | Minor matrix extraction and recursive $N \times N$ determinant calculation | **Farzaneh Aghighi** |
+
+---
+
+### 3️⃣ Group 3: Equation Solving (`arka_math.equations`)
+Analytical and numerical root-finding algorithms for algebraic equations, nonlinear functions, and linear systems.
+
+| Module | Functions | Description | Contributor |
+| :--- | :--- | :--- | :--- |
+| `analytic_equations.py` | `solve_linear`, `solve_quadratic` | Exact solvers for linear and quadratic equations (including `complex` roots) | **Sorena Emadi** |
+| `newton_raphson.py` | `newton_raphson` | Iterative root-finding using analytical or automatic numerical derivatives | **Saba Darvish** |
+| `bisection.py` | `bisection` | Bracketing root-finding over $[a, b]$ using the bisection algorithm | **Hadi Firouzjaei** |
+| `linear_systems.py` | `cramer_solve` | Solving square linear systems $Ax = b$ via Cramer's Rule | **Erfan Rashidi** |
+
+---
+
+### 4️⃣ Group 4: Derivatives (`arka_math.derivatives`)
+Numerical differentiation based on finite-difference approximations and function behavior analysis.
+
+| Module | Functions | Description | Contributor |
+| :--- | :--- | :--- | :--- |
+| `first_derivative.py` | `derivative_forward`, `derivative_backward`, `derivative_central`, `tangent_slope` | First-order derivatives via forward, backward, and central differences | **Dina Kianfar** |
+| `higher_derivatives.py` | `second_derivative`, `third_derivative` | Second- and third-order numerical derivatives for concavity and inflection analysis | **Erfan Rashidi** |
+| `partial_gradient.py` | `partial_derivative`, `gradient` | Partial derivatives and gradient vectors for multivariable functions | **Amirreza Khatir** |
+| `derivative_application.py` | `derivative`, `find_local_extrema`, `tangent_line_equation` | Local maxima/minima detection on $[a, b]$ and tangent line equation generation | **Saleh Shakibi** |
+
+---
+
+### 5️⃣ Group 5: Integrals (`arka_math.integrals`)
+Numerical integration methods for single-variable and two-variable functions over bounded intervals.
+
+| Module | Functions | Description | Contributor |
+| :--- | :--- | :--- | :--- |
+| `riemann.py` | `left_riemann`, `right_riemann`, `mid_riemann` | Definite integral approximation using left, right, and midpoint Riemann sums | **Mohammad Irani** |
+| `trapezoid.py` | `trapezoid` | Numerical integration using the composite trapezoidal rule | **Sorena Emadi** |
+| `simpson.py` | `simpson` | High-accuracy definite integration using Simpson's 1/3 rule | **Amir Soleymani** |
+| `double_integral.py` | `double_integral` | Double integration of $f(x, y)$ over $[x_{\min}, x_{\max}] \times [y_{\min}, y_{\max}]$ | **Hadi Firouzjaei** |
+
+---
+
+## 📂 Project Structure
+
+```text
+Project1-Arka_math-library/
+├── pyproject.toml
+├── README.md
+├── LICENSE
+├── .gitignore
+├── image/
+│   └── Project_1.jpg
+├── src/
+│   └── arka_math/
+│       ├── __init__.py
+│       ├── cli.py
+│       ├── trigonometry/
+│       │   ├── __init__.py
+│       │   ├── basic_trig.py
+│       │   ├── secondary_trig.py
+│       │   ├── inverse_trig.py
+│       │   └── hyperbolic.py
+│       ├── matrices/
+│       │   ├── __init__.py
+│       │   ├── matrix_validation.py
+│       │   ├── basic_operations.py
+│       │   ├── multiply_transpose.py
+│       │   └── determinant.py
+│       ├── equations/
+│       │   ├── __init__.py
+│       │   ├── analytic_equations.py
+│       │   ├── bisection.py
+│       │   ├── newton_raphson.py
+│       │   └── linear_systems.py
+│       ├── derivatives/
+│       │   ├── __init__.py
+│       │   ├── first_derivative.py
+│       │   ├── higher_derivatives.py
+│       │   ├── partial_gradient.py
+│       │   └── derivative_application.py
+│       └── integrals/
+│           ├── __init__.py
+│           ├── riemann.py
+│           ├── trapezoid.py
+│           ├── simpson.py
+│           └── double_integral.py
+└── tests/
+    └── test_arka_math.py
+```
+
+---
+
+## 🧪 Running Unit Tests
+
+To run the full unit test suite across all five subpackages:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+---
+
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
