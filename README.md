@@ -110,10 +110,10 @@ Numerical computation of circular, inverse, and hyperbolic functions using Taylo
 
 | Module | Functions & Constants | Description | Contributor |
 | :--- | :--- | :--- | :--- |
-| `basic_trig.py` | `PI`, `degree_to_radian`, `radian_to_degree`, `sin`, `cos` | Angle unit conversions and Taylor-series sine & cosine | **Amirreza Sistani** |
-| `secondary_trig.py` | `tan`, `cot`, `sec`, `csc` | Secondary trigonometric functions with asymptote zero-division handling | **Hadi Firouzjaei** |
-| `inverse_trig.py` | `arcsin`, `arccos`, `arctan` | Inverse trigonometric functions with domain validation and fast series convergence | **Erfan Rashidi** |
-| `hyperbolic.py` | `exp`, `sinh`, `cosh`, `tanh`, `coth`, `sech`, `csch` | Exponential ($e^x$) and hyperbolic functions with overflow protection | **Mohsen Kakooei** |
+| `basic_trig.py` | `PI`, `degree_to_radian`, `radian_to_degree`, `sin`, `cos` | Angle unit conversions and Taylor-series sine & cosine | [Amirreza Sistani](https://github.com/amirrezasistani) |
+| `secondary_trig.py` | `tan`, `cot`, `sec`, `csc` | Secondary trigonometric functions with asymptote zero-division handling | [Hadi Firouzjaei](https://github.com/HadiFz) |
+| `inverse_trig.py` | `arcsin`, `arccos`, `arctan` | Inverse trigonometric functions with domain validation and fast series convergence | [Erfan Rashidi](https://github.com/ER26-ART) |
+| `hyperbolic.py` | `exp`, `sinh`, `cosh`, `tanh`, `coth`, `sech`, `csch` | Exponential ($e^x$) and hyperbolic functions with overflow protection | [Mohsen Kakooei](https://github.com/MohsenKakooei7) |
 
 ---
 
@@ -122,10 +122,10 @@ Linear algebra operations on 2D nested lists (`list[list[float]]`) without mutat
 
 | Module | Functions | Description | Contributor |
 | :--- | :--- | :--- | :--- |
-| `matrix_validation.py` | `is_valid_matrix`, `validate_matrix`, `get_dimensions`, `print_matrix` | Structural validation, dimension extraction, and formatted console printing | **Artin Azari** |
-| `basic_operations.py` | `add_matrices`, `subtract_matrices`, `scalar_multiply`, `scalar_add` | Element-wise matrix addition/subtraction and scalar operations | **Hadi Firouzjaei** |
-| `multiply_transpose.py` | `transpose`, `multiply_matrices` | Matrix transposition and row-by-column matrix multiplication ($A \times B$) | **Erfan Rashidi** |
-| `determinant.py` | `get_minor`, `determinant` | Minor matrix extraction and recursive $N \times N$ determinant calculation | **Farzaneh Aghighi** |
+| `matrix_validation.py` | `is_valid_matrix`, `validate_matrix`, `get_dimensions`, `print_matrix` | Structural validation, dimension extraction, and formatted console printing | [Artin Azari](https://github.com/Arrtinn) |
+| `basic_operations.py` | `add_matrices`, `subtract_matrices`, `scalar_multiply`, `scalar_add` | Element-wise matrix addition/subtraction and scalar operations | [Hadi Firouzjaei](https://github.com/HadiFz) |
+| `multiply_transpose.py` | `transpose`, `multiply_matrices` | Matrix transposition and row-by-column matrix multiplication ($A \times B$) | [Erfan Rashidi](https://github.com/ER26-ART) |
+| `determinant.py` | `get_minor`, `determinant` | Minor matrix extraction and recursive $N \times N$ determinant calculation | [Farzaneh Aghighi](https://Github.com/FarzanehAghighi) |
 
 ---
 
@@ -134,10 +134,10 @@ Analytical and numerical root-finding algorithms for algebraic equations, nonlin
 
 | Module | Functions | Description | Contributor |
 | :--- | :--- | :--- | :--- |
-| `analytic_equations.py` | `solve_linear`, `solve_quadratic` | Exact solvers for linear and quadratic equations (including `complex` roots) | **Sorena Emadi** |
-| `newton_raphson.py` | `newton_raphson` | Iterative root-finding using analytical or automatic numerical derivatives | **Saba Darvish** |
-| `bisection.py` | `bisection` | Bracketing root-finding over $[a, b]$ using the bisection algorithm | **Hadi Firouzjaei** |
-| `linear_systems.py` | `cramer_solve` | Solving square linear systems $Ax = b$ via Cramer's Rule | **Erfan Rashidi** |
+| `analytic_equations.py` | `solve_linear`, `solve_quadratic` | Exact solvers for linear and quadratic equations (including `complex` roots) | [Sorena Emadi](https://github.com/SorenaEmadi) |
+| `newton_raphson.py` | `newton_raphson` | Iterative root-finding using analytical or automatic numerical derivatives | [Saba Darvish](https://github.com/waitinginthewings) |
+| `bisection.py` | `bisection` | Bracketing root-finding over $[a, b]$ using the bisection algorithm | [Hadi Firouzjaei](https://github.com/HadiFz) |
+| `linear_systems.py` | `cramer_solve` | Solving square linear systems $Ax = b$ via Cramer's Rule | [Erfan Rashidi](https://github.com/ER26-ART) |
 
 ---
 
@@ -146,10 +146,10 @@ Numerical differentiation based on finite-difference approximations and function
 
 | Module | Functions | Description | Contributor |
 | :--- | :--- | :--- | :--- |
-| `first_derivative.py` | `derivative_forward`, `derivative_backward`, `derivative_central`, `tangent_slope` | First-order derivatives via forward, backward, and central differences | **Dina Kianfar** |
-| `higher_derivatives.py` | `second_derivative`, `third_derivative` | Second- and third-order numerical derivatives for concavity and inflection analysis | **Erfan Rashidi** |
-| `partial_gradient.py` | `partial_derivative`, `gradient` | Partial derivatives and gradient vectors for multivariable functions | **Amirreza Khatir** |
-| `derivative_application.py` | `derivative`, `find_local_extrema`, `tangent_line_equation` | Local maxima/minima detection on $[a, b]$ and tangent line equation generation | **Saleh Shakibi** |
+| `first_derivative.py` | `derivative_forward`, `derivative_backward`, `derivative_central`, `tangent_slope` | First-order derivatives via forward, backward, and central differences | [Dina Kianfar](https://github.com/dinnakianfrr) |
+| `higher_derivatives.py` | `second_derivative`, `third_derivative` | Second- and third-order numerical derivatives for concavity and inflection analysis | [Erfan Rashidi](https://github.com/ER26-ART) |
+| `partial_gradient.py` | `partial_derivative`, `gradient` | Partial derivatives and gradient vectors for multivariable functions | [Amirreza Khatir](https://github.com/amir3141) |
+| `derivative_application.py` | `derivative`, `find_local_extrema`, `tangent_line_equation` | Local maxima/minima detection on $[a, b]$ and tangent line equation generation | [Saleh Shakibi](https://github.com/SalehSh1632) |
 
 ---
 
@@ -158,11 +158,10 @@ Numerical integration methods for single-variable and two-variable functions ove
 
 | Module | Functions | Description | Contributor |
 | :--- | :--- | :--- | :--- |
-| `riemann.py` | `left_riemann`, `right_riemann`, `mid_riemann` | Definite integral approximation using left, right, and midpoint Riemann sums | **Mohammad Irani** |
-| `trapezoid.py` | `trapezoid` | Numerical integration using the composite trapezoidal rule | **Sorena Emadi** |
-| `simpson.py` | `simpson` | High-accuracy definite integration using Simpson's 1/3 rule | **Amir Soleymani** |
-| `double_integral.py` | `double_integral` | Double integration of $f(x, y)$ over $[x_{\min}, x_{\max}] \times [y_{\min}, y_{\max}]$ | **Hadi Firouzjaei** |
-
+| `riemann.py` | `left_riemann`, `right_riemann`, `mid_riemann` | Definite integral approximation using left, right, and midpoint Riemann sums | [Mohammad Irani](https://github.com/mohammadirani07) |
+| `trapezoid.py` | `trapezoid` | Numerical integration using the composite trapezoidal rule | [Sorena Emadi](https://github.com/SorenaEmadi) |
+| `simpson.py` | `simpson` | High-accuracy definite integration using Simpson's 1/3 rule | [Amir Soleymani](https://github.com/soleymaniamir-3) |
+| `double_integral.py` | `double_integral` | Double integration of $f(x, y)$ over $[x_{\min}, x_{\max}] \times [y_{\min}, y_{\max}]$ | [Hadi Firouzjaei](https://github.com/HadiFz) |
 ---
 
 ## 📂 Project Structure
